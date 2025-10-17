@@ -1,0 +1,1 @@
+console.log("Here we can see the external javascript file is linked properly.");
